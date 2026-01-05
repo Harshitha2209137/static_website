@@ -1,0 +1,372 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.page{
+    width: 100svw;
+    height: 100svh;
+}
+#p1{
+    background-image: url("public/background_page1.avif");
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+#p2{
+    background-color: white;
+}
+#p3{
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#p4{
+    background-image: url("public/man_image_page4.jpg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    position: relative;
+    top: 20%;
+}
+.mobile{
+    width: 15%;
+    height: 5%;
+    background-color: white;
+    position: relative;
+    top: 3%;
+    left: 64%;
+}
+.devp{
+    width: 20%;
+    height: 5%;
+    background-color: white;
+    position: relative;
+    bottom: 7%;
+    top: -2%;
+    left: 78%;
+}
+.box
+{
+    width: 30%;
+    height: 60%;
+    background-color: aqua;
+    position: relative;
+    top: 3%;
+    left: 67%;
+}
+.b1{
+    width: 100%;
+    height: 50%;
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.b2{
+     width: 100%;
+    height: 50%;
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+#b1-a,#b1-b{
+    width: 40%;
+    height: 90%;
+    background-color: white;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+#b2-a,#b2-b{
+    width: 40%;
+    height: 90%;
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+#b1-a:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+}
+#b1-b:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+}
+#b2-a:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+}
+#b2-b:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+}
+.text1
+{
+    width: 40%;
+    height: 8%;
+    background-color: white;
+    position: relative;
+    top: 3%;
+    left: 30%;
+}
+h1{
+    font-size: 30px;
+    font-style: normal;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+h4{
+    font-size: 13px;
+}
+.text2
+{
+    width: 50%;
+    height: 10%;
+    background-color: white; 
+    position: relative;
+    top:5%;
+    left: 30%;
+}
+.c{
+    width: 60%;
+    height: 70%;
+    background-color: aqua;
+    position: relative;
+    top: 7%;
+    left: 20%;
+}
+.c1{
+    width: 100%;
+    height: 50%;
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.c2{
+    width: 100%;
+    height: 50%;
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.c1-a,.c1-b{
+    width: 40%;
+    height: 70%;
+    background-color: white;
+    border: 3px solid black;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.c2-a,.c2-b{
+    width: 40%;
+    height: 70%;
+    background-color: white;
+    border: 3px solid black;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.c1-a:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+}
+.c1-b:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+}
+.c2-a:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+}
+.c2-b:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+}
+#logo1{
+    width: 15%;
+    height: 34%;
+    background-color: white;
+    border-radius: 1000px;
+    background-image: url("public/icon_page2.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    position: relative;
+    top: 10%;
+    left: 5%;
+}
+.h1{
+    width: 60%;
+    height: 20%;
+    position: relative;
+    bottom: 30%;
+    left: 30%;
+}
+h5{
+    font-size: 20px;
+}
+#logo2{
+    width: 15%;
+    height: 34%;
+    border-radius: 1000px;
+    background-image: url("public/icon_page2.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    position: relative;
+    top: 10%;
+    left: 5%;
+}
+.p1{
+    width: 80%;
+    height: 30%;
+    position: relative;
+    bottom: 10%;
+    left: 20%;
+}
+p{
+    font-style: normal;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.h2{
+    width: 60%;
+    height: 20%;
+    background-color: white;
+    position: relative;
+    bottom: 30%;
+    left: 30%;
+}
+.box1{
+    width: 50%;
+    height: 70%;
+    background-color: blue;
+    border-radius: 20px;
+}
+.box2{
+    width: 22%;
+    height: 68%;
+    position: relative;
+    background-color: white;
+    top: 8%;
+    right: 5%;
+    border-radius: 10px;
+    background-image: url("public/girl_image_page3.jpg");
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+.t1{
+    width: 55%;
+    height: 20%;
+    color: white;
+    position: relative;
+    top: 15%;
+    left: 10%;
+}
+.t2{
+    width: 60%;
+    height: 15%;
+    color: white;
+    position: relative;
+    top: 20%;
+    left: 10%;
+}
+.l{
+    width: 25%;
+    height: 15%;
+    background-color: blue;
+    border: 2px solid white;
+    border-radius: 100px;
+    color: white;
+    font-size: 18px;
+    position: relative;
+    top: 35%;
+    left: 10%;
+}
+.l:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+}
+.About{
+    width: 10%;
+    height: 4%;
+    position: relative;
+    top: 5%;
+    left: 54%;
+}
+.bulid{
+    width: 25%;
+    height: 13%;
+    position: relative;
+    top: 8%;
+    left: 54%;
+}
+.text3{
+    width: 45%;
+    height: 24%;
+    position: relative;
+    top: 10%;
+    left: 54%;
+}
+h3{
+    color: orangered;
+}
+.read{
+    width: 15%;
+    height: 10%;
+    background-color: blue;
+    border: 2px solid white;
+    border-radius: 100px;
+    color: white;
+    font-size: 18px;
+    position: relative;
+    top: 15%;
+    left: 54%;
+}
+.read:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+}
+.contact{
+    width: 15%;
+    height: 10%;
+    background-color: blue;
+    border: 2px solid white;
+    border-radius: 100px;
+    color: white;
+    font-size: 18px;
+    position: relative;
+    top: 45%;
+    left: 66%;
+}
+.contact:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+}
+.pic{
+    width: 50px;
+    height: 50px;
+    background-color: white;
+    background-image: url("public/phone_icon_page4.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    border-radius: 110px;
+    position: relative;
+    top: 240px;
+    left: 90px;
+}
+.img{
+    width: 10%;
+    height: 5%;
+    position: relative;
+    top: 32%;
+    left: 57%;
+}
+h6{
+    font-size: 15px;
+}
